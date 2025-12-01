@@ -1,0 +1,554 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+body {
+  line-height: 1;
+  font-family: "Montserrat", sans-serif;
+}
+ol,
+ul {
+  list-style: none;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+* {
+  box-sizing: border-box;
+}
+img {
+  max-width: 100%;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+/*Headder Styles */
+
+.header .container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+ padding-bottom: 74px;
+padding-top: 58px;}
+.header ul {
+  display: flex;
+   color: rgba(255, 255, 255, 1);
+gap: 24px;
+justify-content: center;
+margin-top: 52px;
+
+
+   /*font-family: Montserrat; */
+font-size: 11px;
+font-weight: 400;
+line-height: 14px;
+letter-spacing: 1.3px;
+text-align: left;
+text-transform: uppercase;
+}
+
+/*.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}*/
+
+
+/*.montserrat-<uniquifier> {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}*/
+
+
+/* BLOG COLOUR */
+
+
+.blog .container {
+  background-color: blue;
+  max-width: 800px;
+  margin: 0 auto;
+  /* font-family: "Lato", sans-serif; */
+}
+
+.Post_Info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.POSTERTEXT {
+    position: absolute;
+  left:60px;
+  bottom: 40px;
+
+}
+.POSTTOP {
+  position: relative;
+}
+
+.OtherFontName {
+  color: rgba(255, 255, 255, 1);
+font-size: 18px;
+font-weight: 400;
+line-height: 19px;
+text-align: left;
+}
+.OtherFontDate {
+  color: rgba(255, 255, 255, 1);
+font-family: "Lato", sans-serif;
+font-size: 13px;
+font-weight: 400;
+line-height: 19px;
+text-align: left;
+}
+.OtherFontInfo {
+  color: rgba(255, 255, 255, 1);
+font-size: 28px;
+font-weight: 400;
+line-height: 35px;
+text-align: left;
+max-width: 470px;
+margin-top: 20px;
+}
+.POSTERDOWN {
+  background-color: rgb(255, 255, 255);
+  padding-top: 36px;
+  padding-left: 60px;
+  padding-bottom: 44px;
+  padding-right: 76px;
+}
+.POSTERDOWN p {
+  color: rgba(51, 51, 51, 1);
+font-family: "Lato", sans-serif;
+font-size: 18px;
+font-weight: 400;
+line-height: 25px;
+}
+.POSTERDOWN a {
+  color: rgba(141, 79, 219, 1);
+font-family: "Lato", sans-serif;
+font-size: 17px;
+font-weight: 400;
+line-height: 30px;
+}
+.BLOMORE {
+  background: rgba(241, 241, 241, 1);
+  text-align: center;
+  padding-top: 49px;
+  padding-bottom: 60px;
+}
+.BLOMORE p {
+  color: rgba(51, 51, 51, 1);
+
+font-family: "Lato", sans-serif;
+font-size: 30px;
+font-weight: 400;
+line-height: 36px;
+margin-bottom: 21px;
+}
+
+.BLOMORE a {
+  color: rgba(255, 255, 255, 1);
+font-size: 10px;
+font-weight: 400;
+line-height: 30px;
+letter-spacing: 1px;
+text-transform: uppercase;
+border-radius: 3px;
+background: rgba(141, 79, 219, 1);
+
+padding: 8px 25px 7px 25px;
+display: inline-block;
+}
+
+.User_Info {
+  color: rgba(255, 255, 255, 1);
+font-size: 28px;
+font-weight: 400;
+line-height: 35px;
+letter-spacing: 0%;
+text-align: left;
+}
+
+.Featured_Story {
+  color: rgba(51, 51, 51, 1);
+font-size: 40px;
+font-weight: 400;
+line-height: 40px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+.PersFav {
+  color: rgba(169, 175, 179, 1);
+
+font-family: "Lato", sans-serif;
+font-size: 23px;
+font-weight: 400;
+line-height: 33px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+.All_Stories1 {
+  color: rgba(51, 51, 51, 1);
+
+font-family: "Lato", sans-serif;
+font-size: 15px;
+font-weight: 400;
+line-height: 30px;
+letter-spacing: 0%;
+text-align: center;
+}
+.All_Stories2 {
+color: rgba(141, 79, 219, 1);
+font-family: "Lato", sans-serif;
+font-size: 15px;
+font-weight: 400;
+line-height: 30px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+.differentST {
+background: rgba(255, 255, 255, 1);
+}
+
+.stories-container {
+  max-width: 940px;
+  margin: 0 auto;
+}
+
+.story-box {
+  display: flex;
+  gap: 20px;
+}
+
+
+.Story {
+  width: calc(100% / 3 - 40px / 3);
+}
+
+
+.story-info {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+  position: absolute;
+        bottom: 24px;
+      left: 24px;
+}
+.Story-bottom {
+  color: rgba(0, 0, 0, 1);
+font-size: 18px;
+font-weight: 400;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: left;
+}
+
+.Story-user p:first-child {
+  color: rgba(255, 255, 255, 1);
+font-size: 14px;
+font-weight: 400;
+line-height: 19px;
+letter-spacing: 0%;
+text-align: left;
+}
+
+.Story-user p:last-child {
+  color: rgba(255, 255, 255, 1);
+font-size: 13px;
+font-weight: 400;
+line-height: 18px;
+letter-spacing: 0%;
+text-align: left;
+} 
+
+
+.footer .footer-info {
+  color: rgba(139, 139, 139, 1);
+font-family: "Lato", sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+.footer .footer-info a {
+  color: rgba(141, 79, 219, 1);
+font-family: "Lato", sans-serif;
+font-size: 13px;
+font-weight: 400;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+.footer .footer-credit {
+  color: rgba(139, 139, 139, 1);
+font-family: "Lato", sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+.footer .footer-credit a {
+  color: rgba(141, 79, 219, 1);
+font-family: "Lato", sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+.footer {
+  background: rgba(0, 0, 0, 1);
+  padding-top: 55px;
+  padding-bottom: 45px;
+}
+
+.All_Stories1 {
+  padding-top: 85px;
+  padding-bottom: 90px;
+}
+
+.Featured_Story { 
+  margin-bottom: 25px;
+}
+.stories-container {
+  padding-top: 85px;
+}
+
+.PersFav {
+  margin-bottom: 50px;
+}
+
+.Story-top {
+  position: relative;
+  margin-bottom: 23px;
+}
+
+
+.POSTER img {
+  display: block;
+}
+
+.main {
+  background: url(Img/Main_Bckg.png) no-repeat rgba(0, 0, 0, 0.4);
+  background-size: cover;
+  background-blend-mode: overlay;
+  padding-bottom: 99px;
+}
+
+.header li {
+  border-bottom: 2px solid transparent;
+  padding-bottom: 14px;
+}
+
+.header li:hover {
+  border-bottom: 2px solid  rgba(255, 255, 255, 0.3);
+}
+
+.POSTERDOWN a {
+    border-bottom: 2px solid transparent;
+  padding-bottom: 14px;
+}
+
+.POSTERDOWN a:hover {
+  border-bottom: 2px solid  rgba(123, 123, 123, 0.26);
+}
+
+.BLOMORE a {
+    border-bottom: 6px solid transparent;
+  
+}
+
+.BLOMORE a:hover {
+  border-bottom: 6px solid  #59318a;
+}
+
+.All_Stories1 a {
+    border-bottom: 2px solid transparent;
+}
+
+.All_Stories1 a:hover {
+   border-bottom: 2px solid  rgba(123, 123, 123, 0.26);
+  }
+
+  .footer-info a {
+      border-bottom: 2px solid transparent;
+  }
+
+  .footer-info a:hover {
+    border-bottom: 2px solid  rgba(224, 224, 224, 0.26);
+  }
+
+   .footer-credit a {
+      border-bottom: 2px solid transparent;
+  }
+
+  .footer-credit a:hover {
+    border-bottom: 2px solid  rgba(224, 224, 224, 0.26);
+  }
+
+  .mobile-menu {
+    color: white;
+    font-size: 20px;
+    display: none;
+  }
+
+  @media (max-width:600px) {
+    .header ul {
+      background-color: rgba(0, 0, 0, 0.9);
+      position: absolute;
+      width: 100%;
+      flex-direction: column;
+      z-index: 1;
+      gap: 25px;
+      padding: 15px 0;
+      align-items: center;
+      top: 100px;
+      left: 0;
+      display: none;
+    }
+    .header .Active {
+      display: flex;
+    }
+    .header li {
+      padding: 0;
+      border: none;
+    }
+    .mobile-menu {
+      display: block;
+    }
+    .header container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-left: 15px;
+      padding-right: 15px;
+    }
+  }
